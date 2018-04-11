@@ -4,6 +4,10 @@
 {
 	type: "single",
 	tooltips: "always",
+        onInit: function() {},
+        onStart: function() {},
+        onChange: function() {},
+        onEnd: function() {},
 	classes: {
 		input: "rangeable-input",
 		container: "rangeable-container",
