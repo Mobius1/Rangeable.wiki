@@ -4,16 +4,15 @@
 {
 	type: "single",
 	tooltips: "always",
-	vertical: false,
 	classes: {
-		input: "ranger-input",
-		container: "ranger-container",
-		vertical: "ranger-vertical",
-		progress: "ranger-progress",
-		handle: "ranger-handle",
-		tooltip: "ranger-tooltip",
-		track: "ranger-track",
-		multiple: "ranger-multiple",
+		input: "rangeable-input",
+		container: "rangeable-container",
+		vertical: "rangeable-vertical",
+		progress: "rangeable-progress",
+		handle: "rangeable-handle",
+		tooltip: "rangeable-tooltip",
+		track: "rangeable-track",
+		multiple: "rangeable-multiple",
 	}
 }
 ```
