@@ -1,6 +1,6 @@
 Set the value of the instance.
 
-Just pass a `Number` as the first parameter to set the range to the value you want.
+Just pass a value as the first parameter to set the range to what you want.
 
 ```javascript
 // Set the value to 25
