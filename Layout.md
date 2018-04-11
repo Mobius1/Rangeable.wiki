@@ -33,3 +33,5 @@ When fully rendered, the instance will be laid out in the following ways:
 ```
 
 The extra tooltip in the `double` layout is used to display the values when the two single tooltips collide.
+
+You can grab a reference to the nodes quickly by ustilising the [`nodes` property](https://github.com/Mobius1/Rangeable/wiki/nodes).
