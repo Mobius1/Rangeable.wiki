@@ -2,9 +2,8 @@
 #### Default: 
 ```javascript
 {
-	tooltip: true,
-	showTooltips: true,
-	multiple: false,
+	type: "single",
+	tooltips: "always",
 	vertical: false,
 	classes: {
 		input: "ranger-input",
