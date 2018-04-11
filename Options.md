@@ -34,6 +34,7 @@ const rangeable = new Rangeable(input, {
         multiple: "rangeable-multiple",
     }
 });
+```
 
 A full list of the default options can be found [here](https://github.com/Mobius1/Rangeable/wiki/config).
 
