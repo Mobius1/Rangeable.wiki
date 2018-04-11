@@ -7,3 +7,20 @@ Returns an array of nodes used to render the instance.
 * `handle` - The handle element(s). Will be an `Array` for `double` sliders.
 * `progress` - The progress bar.
 * `tooltip` - The tooltip. Will be an `Array` for `double` sliders.
+
+```html
+
+
+<div class="ranger-container has-tooltip show-tooltip"> <!-- CONTAINER -->
+    <input class="ranger-input" type="range"> <!-- INPUT -->
+    <div class="ranger-track"> <!-- TRACK -->
+        <div class="ranger-progress"> <!-- PROGRESS -->
+            <div class="ranger-handle"> <!-- HANDLE -->
+                <div class="ranger-tooltip"></div> <!-- TOOLTIP -->
+            </div>
+        </div>
+    </div>
+</div>
+
+
+```
