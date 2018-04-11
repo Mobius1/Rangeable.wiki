@@ -1,4 +1,4 @@
-When fully rendered, the instance be laid out in the following ways:
+When fully rendered, the instance will be laid out in the following ways:
 
 ## Single Layout
 ```html
