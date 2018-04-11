@@ -3,12 +3,32 @@ A `Rangeable` instance can be initialised with a number of custom options.
 Just pass an `Object` to the `constructor` with your options:
 
 ```javascript
-const rangeable = new Rangeable('#myRangeInput', {
-    type: "double",
-    values: [10, 45],
-    ...
+const rangeable = new Rangeable(input, {
+    type: "single",
+    tooltips: "always",
+    onInit: function() {
+        // do something when the instance has loaded
+    },
+    onStart: function() {
+        // do something on mousedown/touchstart
+    },
+    onChange: function() {
+        // do something when the value changes
+    },
+    onEnd: function() {
+        // do something on mouseup/touchend
+    },
+    classes: {
+        input: "rangeable-input",
+        container: "rangeable-container",
+        vertical: "rangeable-vertical",
+        progress: "rangeable-progress",
+        handle: "rangeable-handle",
+        tooltip: "rangeable-tooltip",
+        track: "rangeable-track",
+        multiple: "rangeable-multiple",
+    }
 });
-```
 
 A full list of the default options can be found [here](https://github.com/Mobius1/Rangeable/wiki/config).
 
