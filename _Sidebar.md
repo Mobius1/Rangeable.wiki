@@ -21,3 +21,4 @@
 ### Public Methods
 * [destroy()](https://github.com/Mobius1/Rangeable/wiki/destroy())
 * [init()](https://github.com/Mobius1/Rangeable/wiki/init())
+* [setValue()](https://github.com/Mobius1/Rangeable/wiki/setValue())
