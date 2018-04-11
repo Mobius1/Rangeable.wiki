@@ -1,4 +1,4 @@
-When rendered, the instance will insert new elements which are laid out in the following ways:
+When fully rendered, the instance be laid out in the following ways:
 
 ## Single Layout
 ```html
@@ -31,3 +31,5 @@ When rendered, the instance will insert new elements which are laid out in the f
     </div>
 </div>
 ```
+
+The extra tooltip in the `double` layout is used to display the values when the two single tooltips collide.
