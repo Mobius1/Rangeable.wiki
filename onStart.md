@@ -1,5 +1,5 @@
-## Type: 'Function`
-### Default `undefined`
+### Type: `Function`
+#### Default `undefined`
 
 Define a callback to be called on `mousedown/touchstart`.
 
