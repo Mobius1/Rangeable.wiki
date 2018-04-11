@@ -4,4 +4,4 @@ Check out the [Initialisation](https://github.com/Mobius1/Rangeable/wiki/Initial
 
 For advanced usage you can check out the [Public Methods](https://github.com/Mobius1/Rangeable/wiki/Public-Methods) page.
 
-Don't forget to check out the [live demos]((https://codepen.io/collection/AEWWkz/)!
+Don't forget to check out the [live demos](https://codepen.io/collection/AEWWkz/)!
