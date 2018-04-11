@@ -15,7 +15,12 @@
 * [tooltips](https://github.com/Mobius1/Rangeable/wiki/tooltips)
 
 ### Properties
+* [input](https://github.com/Mobius1/Rangeable/wiki/input)
 * [config](https://github.com/Mobius1/Rangeable/wiki/config)
+* [double](https://github.com/Mobius1/Rangeable/wiki/double)
+* [nodes](https://github.com/Mobius1/Rangeable/wiki/nodes)
+* [rects](https://github.com/Mobius1/Rangeable/wiki/rects)
+* [touch](https://github.com/Mobius1/Rangeable/wiki/touch)
 
 
 ### Public Methods
