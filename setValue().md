@@ -7,8 +7,7 @@ Just pass a `Number` as the first parameter to set the range to the value you wa
 rangeable.setValue(25);
 ```
 
-If using `multiple` option, you can tell the instance which value to set be passing the `index` as the second parameter:
-
+If the instance is using the `multiple` option, you can tell the it which value to set by passing the `index` as the second parameter:
 
 ```javascript
 // Set the first value to 12
