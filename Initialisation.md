@@ -1,4 +1,10 @@
-Create a new instance:
+Start out with the input element you want to enable the Rangeable on:
+
+```html
+<input type="range" min="0" max="100" step="1">
+```
+
+Now create a new instance:
 
 ```javascript
 const rangeable = new Rangeable(input, options);
