@@ -1,4 +1,4 @@
-### Type: 'Function`
+### Type: `Function`
 #### Default `undefined`
 
 Define a callback to be called on value change.
