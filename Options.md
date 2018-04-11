@@ -4,7 +4,7 @@ Just pass an `Object` to the `constructor` with your options:
 
 ```javascript
 const rangeable = new Rangeable('#myRangeInput', {
-    multiple: true,
+    type: "double",
     values: [10, 45],
     ...
 });
