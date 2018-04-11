@@ -1,6 +1,7 @@
 Set the value of the instance.
 
-Set the value to 25
+
 ```javascript
+// Set the value to 25
 rangeable.setValue(25);
 ```
