@@ -2,12 +2,12 @@ When fully rendered, the instance will be laid out in the following ways:
 
 ## Single Layout
 ```html
-<div class="ranger-container has-tooltip show-tooltip"> <!-- CONTAINER -->
-    <input class="ranger-input" type="range"> <!-- INPUT -->
-    <div class="ranger-track"> <!-- TRACK -->
-        <div class="ranger-progress"> <!-- PROGRESS -->
-            <div class="ranger-handle"> <!-- HANDLE -->
-                <div class="ranger-tooltip"></div> <!-- TOOLTIP -->
+<div class="rangeable-container has-tooltip show-tooltip"> <!-- CONTAINER -->
+    <input class="rangeable-input" type="range"> <!-- INPUT -->
+    <div class="rangeable-track"> <!-- TRACK -->
+        <div class="rangeable-progress"> <!-- PROGRESS -->
+            <div class="rangeable-handle"> <!-- HANDLE -->
+                <div class="rangeable-tooltip"></div> <!-- TOOLTIP -->
             </div>
         </div>
     </div>
@@ -16,17 +16,17 @@ When fully rendered, the instance will be laid out in the following ways:
 
 ## Double Layout
 ```html
-<div class="ranger-container has-tooltip show-tooltip"> <!-- CONTAINER -->
-    <input class="ranger-input" type="range"> <!-- INPUT -->
-    <div class="ranger-track"> <!-- TRACK -->
-        <div class="ranger-progress"> <!-- PROGRESS -->
-            <div class="ranger-handle"> <!-- HANDLE 1 -->
-                <div class="ranger-tooltip"></div> <!-- TOOLTIP 1 -->
+<div class="rangeable-container has-tooltip show-tooltip"> <!-- CONTAINER -->
+    <input class="rangeable-input" type="range"> <!-- INPUT -->
+    <div class="rangeable-track"> <!-- TRACK -->
+        <div class="rangeable-progress"> <!-- PROGRESS -->
+            <div class="rangeable-handle"> <!-- HANDLE 1 -->
+                <div class="rangeable-tooltip"></div> <!-- TOOLTIP 1 -->
             </div>
-            <div class="ranger-handle"> <!-- HANDLE 2 -->
-                <div class="ranger-tooltip"></div> <!-- TOOLTIP 2 -->
+            <div class="rangeable-handle"> <!-- HANDLE 2 -->
+                <div class="rangeable-tooltip"></div> <!-- TOOLTIP 2 -->
             </div>
-            <div class="ranger-tooltip"></div> <!-- TOOLTIP 3 -->
+            <div class="rangeable-tooltip"></div> <!-- TOOLTIP 3 -->
         </div>
     </div>
 </div>
