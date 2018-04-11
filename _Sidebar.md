@@ -6,12 +6,12 @@
 ## API
 
 ### Options
+* [type](https://github.com/Mobius1/Rangeable/wiki/type)
 * [min](https://github.com/Mobius1/Rangeable/wiki/min)
 * [max](https://github.com/Mobius1/Rangeable/wiki/max)
 * [step](https://github.com/Mobius1/Rangeable/wiki/step)
 * [value](https://github.com/Mobius1/Rangeable/wiki/value)
 * [vertical](https://github.com/Mobius1/Rangeable/wiki/vertical)
-* [multiple](https://github.com/Mobius1/Rangeable/wiki/multiple)
 * [tooltips](https://github.com/Mobius1/Rangeable/wiki/tooltips)
 
 ### Properties
