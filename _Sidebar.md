@@ -30,5 +30,7 @@
 * [destroy()](https://github.com/Mobius1/Rangeable/wiki/destroy())
 * [init()](https://github.com/Mobius1/Rangeable/wiki/init())
 * [update()](https://github.com/Mobius1/Rangeable/wiki/update())
+* [disable()](https://github.com/Mobius1/Rangeable/wiki/disable())
+* [enable()](https://github.com/Mobius1/Rangeable/wiki/enable())
 * [setValue()](https://github.com/Mobius1/Rangeable/wiki/setValue())
 * [getValue()](https://github.com/Mobius1/Rangeable/wiki/getValue())
