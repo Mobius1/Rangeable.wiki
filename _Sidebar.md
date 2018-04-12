@@ -25,6 +25,7 @@
 * [double](https://github.com/Mobius1/Rangeable/wiki/double)
 * [nodes](https://github.com/Mobius1/Rangeable/wiki/nodes)
 * [rects](https://github.com/Mobius1/Rangeable/wiki/rects)
+* [disabled](https://github.com/Mobius1/Rangeable/wiki/disabled)
 
 ### Public Methods
 * [destroy()](https://github.com/Mobius1/Rangeable/wiki/destroy())
