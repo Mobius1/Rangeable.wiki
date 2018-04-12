@@ -1,1 +1,1 @@
-Disable the instance.
+Disable the instance if enabled.
