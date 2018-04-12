@@ -13,5 +13,6 @@ rangeable.methodName();
 * [update()](https://github.com/Mobius1/Rangeable/wiki/update())
 * [disable()](https://github.com/Mobius1/Rangeable/wiki/disable())
 * [enable()](https://github.com/Mobius1/Rangeable/wiki/enable())
+* [reset()](https://github.com/Mobius1/Rangeable/wiki/reset())
 * [setValue()](https://github.com/Mobius1/Rangeable/wiki/setValue())
 * [getValue()](https://github.com/Mobius1/Rangeable/wiki/getValue())
