@@ -24,3 +24,5 @@ const rangeable = new Rangeable('#myRangeInput', {
     ...
 });
 ```
+
+You can also access the instance via the `rangeable` property attached to the input.
