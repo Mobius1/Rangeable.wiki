@@ -1,9 +1,14 @@
 Rangeable exposes a number of methods that can be called at any time.
 
 ```javascript
-const rangeable = new Rangeable();
+const myInput = document.getElementById("myInput");
+const mySlider = new Rangeable(input);
 
-rangeable.methodName();
+mySlider.methodName();
+
+// or
+
+myInput.rangeable.methodName();
 ```
 ---
 
