@@ -1,5 +1,6 @@
 ## Getting Started
 * [Initialisation](https://github.com/Mobius1/Rangeable/wiki/Initialisation)
+* [Accessability](https://github.com/Mobius1/Rangeable/wiki/Accessability)
 * [Layout](https://github.com/Mobius1/Rangeable/wiki/Layout)
 * [Options](https://github.com/Mobius1/Rangeable/wiki/Options)
 * [Public Methods](https://github.com/Mobius1/Rangeable/wiki/Public-Methods)
