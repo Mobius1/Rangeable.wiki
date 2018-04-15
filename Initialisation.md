@@ -26,7 +26,3 @@ const rangeable = new Rangeable('#myRangeInput', {
 ```
 
 You can also access the instance via the `rangeable` property attached to the input.
-
-## Accessability
-
-Whether the instance is a `single` or `double` slider, you can tab to the handles and control them with the arrow keys as you would with a native range slider.
