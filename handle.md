@@ -51,3 +51,5 @@ const slider = new Rangeable(myInput, {
     }
 });
 ```
+
+# [Live Demo](https://codepen.io/Mobius1/pen/wmVZPV?editors=0010)
