@@ -11,6 +11,8 @@ const rangeable = new Rangeable(input, {
     step: 1,
     value: 50,
     vertical: false,
+    handle: undefined,
+    handles: undefined,
     onInit: function() {
         // do something when the instance has loaded
     },
