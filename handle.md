@@ -1,5 +1,13 @@
 ### Type: `Object`
 
+```javascript
+handle: {
+    min: Number,
+    max: Number,
+   locked: Boolean
+}
+```
+
 Set a variety of options for the handle on single sliders.
 
 ### `min`
