@@ -15,6 +15,7 @@
 * [value](https://github.com/Mobius1/Rangeable/wiki/value)
 * [vertical](https://github.com/Mobius1/Rangeable/wiki/vertical)
 * [tooltips](https://github.com/Mobius1/Rangeable/wiki/tooltips)
+* [handle](https://github.com/Mobius1/Rangeable/wiki/handle)
 * [onInit](https://github.com/Mobius1/Rangeable/wiki/onInit)
 * [onStart](https://github.com/Mobius1/Rangeable/wiki/onStart)
 * [onChange](https://github.com/Mobius1/Rangeable/wiki/onChange)
