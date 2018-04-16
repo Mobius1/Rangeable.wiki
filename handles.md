@@ -1,3 +1,7 @@
+### Type 'Array'
+
+Double sliders only.
+
 Same setup for the [`handle`](https://github.com/Mobius1/Rangeable/wiki/handle) property, but instead of passing an object, you must pass an `array` of objects - one for each handle.
 
 ```javascript
