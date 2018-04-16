@@ -1,5 +1,7 @@
 ### Type: `Object`
 
+Single sliders only. See the [`handles`](https://github.com/Mobius1/Rangeable/wiki/handles) property for use on double sliders.
+
 ```javascript
 handle: {
     min: Number,
