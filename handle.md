@@ -3,17 +3,17 @@
 Set a variety of options for the handle on single sliders.
 
 ### `min`
-#### Type: `Number`
+##### Type: `Number`
 
 Set the minimum value the handle can move to.
 
 ### `max`
-#### Type: `Number`
+##### Type: `Number`
 
 Set the maximum value the handle can move to.
 
 ### `locked`
-#### Type: `Boolean`
+##### Type: `Boolean`
 
 Set to `true` to lock the handle and prevent movement with mouse/touch controls.
 
