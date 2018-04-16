@@ -8,7 +8,7 @@ handle: {
 }
 ```
 
-# [Live Demo](https://codepen.io/Mobius1/pen/wmVZPV)
+# [Live Demo](https://codepen.io/Mobius1/pen/wmVZPV?editors=0010)
 
 Set a variety of options for the handle on single sliders.
 
