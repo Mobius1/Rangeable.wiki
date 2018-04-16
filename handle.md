@@ -14,8 +14,9 @@ Set the maximum value the handle can move to.
 
 Set to `true` to lock the handle and prevent movement with mouse/touch controls.
 
-## Example
+## Example 1
 
+Create a slider with a range of `0` to `100`, but limit the handle to `10` and `80`:
 ```javascript
 const slider = new Rangeable(myInput, {
     min: 0,
@@ -24,6 +25,17 @@ const slider = new Rangeable(myInput, {
         min: 10
         max: 80,
 
+    }
+});
+```
+
+## Example 2
+
+Lock the handle to prevent movement:
+```javascript
+const slider = new Rangeable(myInput, {
+    handle: {
+        locked: true
     }
 });
 ```
