@@ -1,0 +1,17 @@
+Same setup for the [`handle`](https://github.com/Mobius1/Rangeable/wiki/handle) property, but instead of passing an object, you must pass an `array` of objects - one for each handle.
+
+```javascript
+const slider = new Rangeable(myInput, {
+    min: 0,
+    max: 100,
+    handles: [{
+        min: 10,
+        max: 30,
+    }, {
+        min: 70
+        max: 90,
+    }]
+});
+```
+
+# [Live Demo](https://codepen.io/Mobius1/pen/vRoMpV?editors=0010)
