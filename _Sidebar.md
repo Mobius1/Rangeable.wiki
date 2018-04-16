@@ -21,6 +21,7 @@
 * [onStart](https://github.com/Mobius1/Rangeable/wiki/onStart)
 * [onChange](https://github.com/Mobius1/Rangeable/wiki/onChange)
 * [onEnd](https://github.com/Mobius1/Rangeable/wiki/onEnd)
+* [updateThrottle](https://github.com/Mobius1/Rangeable/wiki/updateThrottle)
 
 ### Properties
 * [input](https://github.com/Mobius1/Rangeable/wiki/input)
