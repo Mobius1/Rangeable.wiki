@@ -4,7 +4,7 @@
 handle: {
     min: Number,
     max: Number,
-   locked: Boolean
+    locked: Boolean
 }
 ```
 
