@@ -8,6 +8,8 @@ handle: {
 }
 ```
 
+# [Live Demo](https://codepen.io/Mobius1/pen/wmVZPV)
+
 Set a variety of options for the handle on single sliders.
 
 ### `min`
