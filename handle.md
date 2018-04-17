@@ -2,6 +2,8 @@
 
 Single sliders only. See the [`handles`](https://github.com/Mobius1/Rangeable/wiki/handles) property for use on double sliders.
 
+The `min` and `min` values can also be set dynamically with the `setLimits()` method.
+
 ```javascript
 handle: {
     min: Number,
