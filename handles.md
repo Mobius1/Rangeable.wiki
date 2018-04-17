@@ -4,6 +4,8 @@ Double sliders only. See the [`handle`](https://github.com/Mobius1/Rangeable/wik
 
 Same setup for the [`handle`](https://github.com/Mobius1/Rangeable/wiki/handle) property, but instead of passing an object, you must pass an `array` of objects - one for each handle.
 
+The `min` and `min` values can also be set dynamically with the [`setLimits()`](https://github.com/Mobius1/Rangeable/wiki/setLimits()) method.
+
 ```javascript
 const slider = new Rangeable(myInput, {
     min: 0,
