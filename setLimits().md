@@ -11,6 +11,8 @@ slider.setLimits({
 });
 ```
 
+# [Live Demo](https://codepen.io/Mobius1/pen/vRoMpV?editors=0010)
+
 ### Double
 Pass an array of objects (one for each handle) with the `min` and/or `max` properties to set the limits for the handle.
 ```javascript
