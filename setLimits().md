@@ -26,3 +26,5 @@ slider.setLimits([
     },
 ]);
 ```
+
+# [Live Demo](https://codepen.io/Mobius1/pen/vRoMpV?editors=0010)
