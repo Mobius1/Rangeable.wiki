@@ -10,7 +10,7 @@ slider.setLimits({
 ```
 
 ### Double
-Pass an array of objects with the `min` and/or `max` properties to set the limits for the handle.
+Pass an array of objects (one for each handle) with the `min` and/or `max` properties to set the limits for the handle.
 ```javascript
 slider.setLimits([
     {
