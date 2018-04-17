@@ -1,6 +1,7 @@
 Sets the limits for the handles.
 
 ### Single
+Pass an object with the `min` and/or `max` properties to set the limits for the handle.
 ```javascript
 slider.setLimits({
     min: 10,
@@ -9,6 +10,7 @@ slider.setLimits({
 ```
 
 ### Double
+Pass an array of objects with the `min` and/or `max` properties to set the limits for the handle.
 ```javascript
 slider.setLimits([
     {
