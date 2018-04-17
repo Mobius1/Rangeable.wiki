@@ -42,3 +42,4 @@
 * [getValue()](https://github.com/Mobius1/Rangeable/wiki/getValue())
 * [stepUp()](https://github.com/Mobius1/Rangeable/wiki/stepUp())
 * [stepDown()](https://github.com/Mobius1/Rangeable/wiki/stepDown())
+* [setLimits()](https://github.com/Mobius1/Rangeable/wiki/setLimits())
