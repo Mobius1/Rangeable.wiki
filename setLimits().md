@@ -1,5 +1,7 @@
 Sets the limits for the handles.
 
+The instance will automatically set the value to within the limits should the current one be outside of them.
+
 ### Single
 Pass an object with the `min` and/or `max` properties to set the limits for the handle.
 ```javascript
@@ -22,5 +24,3 @@ slider.setLimits([
     },
 ]);
 ```
-
-Ihe instance will automatically set the value to within the limits should the current one be outside of them.
