@@ -22,3 +22,5 @@ slider.setLimits([
     },
 ]);
 ```
+
+Ihe instance will automatically set the value to within the limits should the current one be outside of them.
