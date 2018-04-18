@@ -1,4 +1,4 @@
-Sets the limits for the handles.
+Quickly sets the limits for the handles.
 
 The instance will automatically set the value to within the limits should the current one be outside of them.
 
