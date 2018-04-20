@@ -1,7 +1,5 @@
 ### Type: `Object|Array`
 
-The `min` and `min` values can also be set dynamically with the [`setLimits()`](https://github.com/Mobius1/Rangeable/wiki/setLimits()) method.
-
 ```javascript
 // single slider
 controls: {
@@ -23,6 +21,8 @@ controls: [{
 ```
 
 Set a variety of options for the handle on sliders.
+
+The `min` and `min` values can also be set dynamically with the [`setLimits()`](https://github.com/Mobius1/Rangeable/wiki/setLimits()) method.
 
 ### `min`
 ##### Type: `Number`
