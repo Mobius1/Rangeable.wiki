@@ -58,7 +58,7 @@ const slider = new Rangeable(myInput, {
 
 Same setup as for single sliders, but instead of passing an object, you must pass an `array` of objects - one for each handle.
 
-Create a double slider with a `min` of `0` and a `max` of `100`, but limit the handles to `10` to `30` and `70` to `90` respectively.
+Create a double slider with a `min` of `0` and a `max` of `100`, but limit the handles to `10` to `30` and `70` to `90` respectively:
 
 ```javascript
 const slider = new Rangeable(myInput, {
