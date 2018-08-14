@@ -12,17 +12,19 @@ const rangeable = new Rangeable(input, {
     value: 50,
     vertical: false,
     controls: undefined,
-    formalTooltip: text => text,
-    onInit: function() {
+    formalTooltip: function(val) {
+        // format the tooltip content
+    },
+    onInit: function(val) {
         // do something when the instance has loaded
     },
-    onStart: function() {
+    onStart: function(val) {
         // do something on mousedown/touchstart
     },
-    onChange: function() {
+    onChange: function(val) {
         // do something when the value changes
     },
-    onEnd: function() {
+    onEnd: function(val) {
         // do something on mouseup/touchend
     }
 });
