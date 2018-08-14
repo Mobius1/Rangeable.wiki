@@ -12,6 +12,7 @@ const rangeable = new Rangeable(input, {
     value: 50,
     vertical: false,
     controls: undefined,
+    formalTooltip: text => text,
     onInit: function() {
         // do something when the instance has loaded
     },
@@ -38,6 +39,7 @@ const rangeable = new Rangeable(input, {
 * [vertical](https://github.com/Mobius1/Rangeable/wiki/vertical)
 * [tooltips](https://github.com/Mobius1/Rangeable/wiki/tooltips)
 * [controls](https://github.com/Mobius1/Rangeable/wiki/controls)
+* [formalTooltip](https://github.com/Mobius1/Rangeable/wiki/formalTooltip)
 * [onInit](https://github.com/Mobius1/Rangeable/wiki/onInit)
 * [onStart](https://github.com/Mobius1/Rangeable/wiki/onStart)
 * [onChange](https://github.com/Mobius1/Rangeable/wiki/onChange)
